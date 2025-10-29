@@ -1,0 +1,57 @@
+.not-found-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #000;
+}
+
+.not-found-container img {
+  width: 300px;
+  max-width: 80vw;
+  margin-bottom: 24px;
+}
+
+.desc1 {
+  color: #fff;
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+  text-align: center;
+}
+
+.desc2 {
+  color: #bdbdbd;
+  font-size: 1.1rem;
+  margin: 0;
+  text-align: center;
+}
+
+@media (max-width: 767px) {
+  .not-found-container img {
+    width: 180px;
+  }
+
+  .desc1 {
+    font-size: 1.35rem;
+  }
+
+  .desc2 {
+    font-size: 1rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .not-found-container img {
+    width: 350px;
+  }
+
+  .desc1 {
+    font-size: 2.3rem;
+  }
+
+  .desc2 {
+    font-size: 1.18rem;
+  }
+}
